@@ -1,0 +1,22 @@
+/* Estilos personalizados */
+
+footer {
+    margin-top: 50px;
+}
+
+img {
+    max-width: 100% !important;
+}
+
+.project-card {
+            transition: transform 0.3s;
+            height: 100%;
+        }
+.project-card:hover {
+            transform: translateY(-5px);
+        }
+.section-title {
+            border-bottom: 2px solid #0d6efd;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+        }
